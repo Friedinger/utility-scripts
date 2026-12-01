@@ -6,6 +6,6 @@ on:
 
 jobs:
   run:
-    uses: Friedinger/configs/.github/workflows/action-conventions.yml@bebbf14f4d4cc08abfc751b1c44378ab0da613aa # v1.5.1
+    uses: Friedinger/configs/.github/workflows/action-conventions.yml@071570b1c262805a3dff1067fbaf9114a266d96a # v1.5.2
     permissions:
       pull-requests: write
