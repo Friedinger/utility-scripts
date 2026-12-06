@@ -13,7 +13,7 @@ permissions: {}
 
 jobs:
   run:
-    uses: Friedinger/configs/.github/workflows/action-sync-webhook.yml@071570b1c262805a3dff1067fbaf9114a266d96a # v1.5.2
+    uses: Friedinger/configs/.github/workflows/action-sync-webhook.yml@1c4aaa41839a6e31f93aaa3ec7e188b2ee9c29d9 # v1.5.3
     secrets:
       WEBHOOK_TOKEN: ${{ secrets.WEBHOOK_TOKEN }}
       WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
