@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "github>Friedinger/configs//renovate/recommended.json#v1.5.3",
-    "github>Friedinger/configs//renovate/friedinger.json#v1.5.3"
+    "github>Friedinger/configs//renovate/recommended.json#v1.5.4",
+    "github>Friedinger/configs//renovate/friedinger.json#v1.5.4"
   ]
 }
