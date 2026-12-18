@@ -8,6 +8,8 @@ on:
     paths: [.github/workflows/sync-labels.yml]
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   run:
     uses: Friedinger/configs/.github/workflows/action-sync-labels.yml@8ec923f3c42dc13f725d0185eeeeed1edc8ad446 # v1.5.4
