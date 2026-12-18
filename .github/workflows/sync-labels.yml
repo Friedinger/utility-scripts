@@ -10,6 +10,6 @@ on:
 
 jobs:
   run:
-    uses: Friedinger/configs/.github/workflows/action-sync-labels.yml@8ec923f3c42dc13f725d0185eeeeed1edc8ad446 # v1.5.4
+    uses: Friedinger/configs/.github/workflows/action-sync-labels.yml@ad998a2cf4dea30096af38b33c2183321b818ae8 # v1.8.0
     permissions:
       issues: write
