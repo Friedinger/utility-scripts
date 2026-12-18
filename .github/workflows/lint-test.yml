@@ -10,6 +10,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  lint-workflows:
+    uses: Friedinger/configs/.github/workflows/action-lint-workflows.yml@ad998a2cf4dea30096af38b33c2183321b818ae8 # v1.8.0
+
   lint:
     name: Lint
     runs-on: ubuntu-latest
