@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { parseArgs } from "node:util";
-import { ask, isInteractive, say } from "../lib/term.ts";
+import { ask, isInteractive, say } from "#/lib/term.ts";
 import { chezmoi } from "./chezmoi.ts";
 import { sync } from "./sync.ts";
 

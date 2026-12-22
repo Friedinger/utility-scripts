@@ -11,7 +11,7 @@ import {
   matchPatterns,
   preview,
   readTracked,
-} from "../src/mise-forget/tracked.ts";
+} from "#/mise-forget/tracked.ts";
 import { config, tempDir, track } from "./helpers.ts";
 
 const cli = fileURLToPath(

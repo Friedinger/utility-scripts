@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { sync } from "../src/dotsync/sync.ts";
+import { sync } from "#/dotsync/sync.ts";
 
 interface Scenario {
   pending?: string;

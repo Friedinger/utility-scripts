@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 import { parseArgs } from "node:util";
-import { git, gitInteractive } from "../lib/git.ts";
-import { pick } from "../lib/picker/index.ts";
-import { ask, isInteractive, paint, plural, say } from "../lib/term.ts";
+import { git, gitInteractive } from "#/lib/git.ts";
+import { pick } from "#/lib/picker/index.ts";
+import { ask, isInteractive, paint, plural, say } from "#/lib/term.ts";
 import {
   type BranchInfo,
   type Commit,

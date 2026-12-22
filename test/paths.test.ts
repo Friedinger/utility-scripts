@@ -4,7 +4,7 @@ import {
   pathKey,
   splitPath,
   wildcardToRegExp,
-} from "../src/lib/paths.ts";
+} from "#/lib/paths.ts";
 
 describe("wildcardToRegExp", () => {
   it("matches * across separators", () => {

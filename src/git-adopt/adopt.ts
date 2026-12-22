@@ -12,7 +12,7 @@ import {
   git,
   gitInteractive,
   gitWith,
-} from "../lib/git.ts";
+} from "#/lib/git.ts";
 
 export interface Identity {
   name: string;

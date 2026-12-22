@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { parseArgs } from "node:util";
-import { pick } from "../lib/picker/index.ts";
-import { ask, isInteractive, plural, say } from "../lib/term.ts";
+import { pick } from "#/lib/picker/index.ts";
+import { ask, isInteractive, plural, say } from "#/lib/term.ts";
 import {
   findStateDir,
   forget,

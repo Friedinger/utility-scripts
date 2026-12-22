@@ -2,8 +2,8 @@
  * State and key handling of the multi-select list, without any terminal I/O,
  * so all of it can be tested directly. `picker/index.ts` draws it.
  */
-import type { Color } from "../term.ts";
-import { pathKey, splitPath } from "../paths.ts";
+import type { Color } from "#/lib/term.ts";
+import { pathKey, splitPath } from "#/lib/paths.ts";
 
 /** How one entry is shown. */
 export interface PickerItem {

@@ -9,7 +9,7 @@ import {
   hasWildcard,
   pathKey,
   wildcardToRegExp,
-} from "../lib/paths.ts";
+} from "#/lib/paths.ts";
 
 /** One tracked config and the entry file(s) in the state directory that record it. */
 export interface TrackedConfig {

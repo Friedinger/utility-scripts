@@ -6,8 +6,8 @@ import {
   git,
   gitAsync,
   gitInteractive,
-} from "../lib/git.ts";
-import { type Color, say } from "../lib/term.ts";
+} from "#/lib/git.ts";
+import { type Color, say } from "#/lib/term.ts";
 
 export type ResultState = "updated" | "current" | "skipped" | "failed";
 

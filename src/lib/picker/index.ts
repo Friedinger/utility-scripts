@@ -7,7 +7,7 @@
  * Enter done · Esc, q or Ctrl+C cancel, plus the caller's action keys.
  */
 import { emitKeypressEvents } from "node:readline";
-import { ask, paint } from "../term.ts";
+import { ask, paint } from "#/lib/term.ts";
 import {
   type Key,
   type KeyResult,

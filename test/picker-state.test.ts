@@ -5,7 +5,7 @@ import {
   PickerState,
   regionHeight,
   wrapKeys,
-} from "../src/lib/picker/state.ts";
+} from "#/lib/picker/state.ts";
 
 const paths = [
   "/p/a/one.toml",

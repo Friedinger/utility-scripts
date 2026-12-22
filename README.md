@@ -9,7 +9,7 @@ folder, each with its own README.
 
 ## Installation
 
-Needs Node.js 24 or newer (the repo pins its version in `mise.toml`). Node runs
+Needs Node.js 24.14 or newer (the repo pins its version in `mise.toml`). Node runs
 the TypeScript sources directly, there is no build step.
 
 ```sh

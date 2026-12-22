@@ -28,7 +28,7 @@ import {
   readIdentity,
   resolveBase,
   rewrite,
-} from "../src/git-adopt/adopt.ts";
+} from "#/git-adopt/adopt.ts";
 import { tempDir } from "./helpers.ts";
 
 const cli = fileURLToPath(new URL("../src/git-adopt/cli.ts", import.meta.url));

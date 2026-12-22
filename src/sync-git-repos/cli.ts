@@ -2,8 +2,8 @@
 import { statSync } from "node:fs";
 import { resolve } from "node:path";
 import { parseArgs } from "node:util";
-import { pick } from "../lib/picker/index.ts";
-import { isInteractive, plural, say } from "../lib/term.ts";
+import { pick } from "#/lib/picker/index.ts";
+import { isInteractive, plural, say } from "#/lib/term.ts";
 import { cloudOnlyRepos, findRepos } from "./repos.ts";
 import {
   type ReviewItem,

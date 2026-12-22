@@ -2,7 +2,7 @@ import { execFile } from "node:child_process";
 import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { promisify } from "node:util";
-import { pathKey } from "../lib/paths.ts";
+import { pathKey } from "#/lib/paths.ts";
 
 /**
  * Git repos below `root`, sorted by path. Does not descend into repos,

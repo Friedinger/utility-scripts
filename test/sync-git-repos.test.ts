@@ -20,15 +20,15 @@ import {
   it,
   vi,
 } from "vitest";
-import { git } from "../src/lib/git.ts";
-import { findRepos } from "../src/sync-git-repos/repos.ts";
+import { git } from "#/lib/git.ts";
+import { findRepos } from "#/sync-git-repos/repos.ts";
 import {
   type ReviewItem,
   Sync,
   type SyncOptions,
   fetchAll,
   preview,
-} from "../src/sync-git-repos/sync.ts";
+} from "#/sync-git-repos/sync.ts";
 import { tempDir } from "./helpers.ts";
 import {
   REPOS,
