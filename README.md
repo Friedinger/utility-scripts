@@ -35,6 +35,13 @@ mise reshim
 
 Repeat both when your global Node version changes.
 
+## [dotsync](src/dotsync/README.md)
+
+Updating a machine's [chezmoi](https://www.chezmoi.io) dotfiles safely takes
+three commands: pull, look at the diff, apply.
+
+`dotsync` runs them in one go and asks before it applies anything.
+
 ## [git-adopt](src/git-adopt/README.md)
 
 When an AI agent builds a branch in the cloud, its commits carry the agent as
