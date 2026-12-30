@@ -12,6 +12,6 @@ permissions: {}
 
 jobs:
   run:
-    uses: Friedinger/configs/.github/workflows/action-sync-labels.yml@1c4f8e5702ce8feca8a4796920417c1e3ce3261a # v1.9.0
+    uses: Friedinger/configs/.github/workflows/action-sync-labels.yml@4fbb24d827a9dbf51ce0741d55bf10625a89d3e4 # v1.10.0
     permissions:
       issues: write
