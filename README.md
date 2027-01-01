@@ -1,4 +1,4 @@
-# utility-scripts
+# Utility Scripts
 
 [![Last Commit](https://img.shields.io/github/last-commit/Friedinger/utility-scripts?style=flat-square&color=orange)](https://github.com/Friedinger/utility-scripts/commits/main)
 [![License: MIT](https://img.shields.io/github/license/Friedinger/utility-scripts?style=flat-square&color=yellow)](LICENSE)
