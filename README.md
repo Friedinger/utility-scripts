@@ -87,4 +87,4 @@ npm run sandbox # throwaway repos to try sync-git-repos on
 
 ## License
 
-[MIT License](LICENSE) © 2026 Friedinger
+This project is licensed under the [MIT License](LICENSE).
