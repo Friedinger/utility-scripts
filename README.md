@@ -1,5 +1,6 @@
-# utility-scripts
+# Utility Scripts
 
+[![Build Status](https://img.shields.io/github/actions/workflow/status/Friedinger/utility-scripts/lint-test.yml?style=flat-square&label=Lint%20and%20Test&color=lime)](https://github.com/Friedinger/utility-scripts/actions/workflows/lint-test.yml)
 [![Last Commit](https://img.shields.io/github/last-commit/Friedinger/utility-scripts?style=flat-square&color=orange)](https://github.com/Friedinger/utility-scripts/commits/main)
 [![License: MIT](https://img.shields.io/github/license/Friedinger/utility-scripts?style=flat-square&color=yellow)](LICENSE)
 
@@ -87,4 +88,4 @@ npm run sandbox # throwaway repos to try sync-git-repos on
 
 ## License
 
-[MIT License](LICENSE) © 2026 Friedinger
+This project is licensed under the [MIT License](LICENSE).
